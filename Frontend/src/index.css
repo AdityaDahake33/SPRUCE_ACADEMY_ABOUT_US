@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-open-sans: "Open Sans", sans-serif;
+  
+  --color-primary: #044C94;
+  --color-secondary: #0078b7;
+  --color-accent: #00a1ba;
+  --color-accent-1: #00c5a2;
+  --color-accent-2: #85e481;
+  --color-accent-3: #f9f871;
+  --color-extra-text: #141414;
+  
+  --radius-small: 4%;
+  --radius-medium: 8%;
+  --radius-large: 16%;
+
+  --font-size-xs: 0.66rem;   /* 8pt */
+  --font-size-sm: 1.16rem;   /* 14pt */
+  --font-size-base: 1.375rem; /* 22pt (P1/Body) */
+  --font-size-lg: 1.5rem;
+  --font-size-4xl: 3rem;     /* 37pt (H2) */
+  --font-size-5xl: 4rem;
+  --font-size-6xl: 5rem;     /* 60pt (H1) */
+  --font-size-7xl: 6rem;
+
+  --spacing-container: 1280px;
+
+  --animate-fadeIn: fadeIn 0.8s ease-out forwards;
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  html, body {
+    font-family: "Open Sans", sans-serif;
+    color: #141414;
+    margin: 0;
+    padding: 0;
+  }
+}
